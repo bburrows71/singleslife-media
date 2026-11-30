@@ -150,3 +150,7 @@ Everything here overrides the Singles Life playbook for this brand.
   Reels lead again: "Quiet with some. Loud with others." (Nov 20) 46 views / 40 reached / 2 interactions, brain Reel "Every retelling edits the memory."
   (Nov 16) 39 / 32, "'No' doesn't need a speech." (Nov 18) 32 / 26; carousels 6-24 views, 3-7 reached. Brain topics do better as Reels than carousels.
   Facebook 0 followers; YouTube 107 views Nov 16-20, 0 subs. Report: reports/2026-11-23.md
+- 2026-11-30 (week Nov 23-29): Instagram 130 -> 129 followers (1 gained, 1 lost). Account views 145 / reach 103 (vs 185 / 111). Reels lead again:
+  "Every complaint hides a request." (Nov 24) 38 views / 33 reached, "'Fine' isn't a feeling." (Nov 28) 33 / 31; carousels 5-13 views, 3-5 reached.
+  Both brain posts were carousels and stayed small; put brain topics on Reel days when possible. Reels got 0 interactions: end with one direct question.
+  Facebook 0 followers; YouTube 55 views reported (Nov 23-24 only), 0 subs. Report: reports/2026-11-30.md
