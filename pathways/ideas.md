@@ -25,7 +25,7 @@ B11. [used 2026-11-16] Memory: why memories change each time they're recalled.
 B12. [used 2026-11-27] Decision fatigue / self-control: what newer research does and doesn't support.
 B13. [used 2026-11-30] Mind-wandering: what research says about how often attention drifts and how that relates to mood.
 B14. Gratitude and the brain: what studies have (and haven't) shown about noticing what's going well.
-B15. Self-compassion vs self-criticism: what research says about how people respond to their own mistakes.
+B15. [used 2026-12-02] Self-compassion vs self-criticism: what research says about how people respond to their own mistakes.
 B16. Expressive writing: what studies found about writing down difficult experiences.
 B17. Social rejection: what brain research says about how being left out registers.
 
