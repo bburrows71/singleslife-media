@@ -77,7 +77,7 @@ B17. Social rejection: what brain research says about how being left out registe
 
 ## Added 2026-11-25 (coaching / inner work)
 35. [used 2026-12-01] (Self-honesty) Notice what you say "I don't care" about. Is it true, or is it safer than admitting you do?
-36. (Relationship patterns) Who do you only call when you need something, and who only calls you then? What does each side of that feel like?
+36. [used 2026-12-04] (Relationship patterns) Who do you only call when you need something, and who only calls you then? What does each side of that feel like?
 37. (How change actually happens) Name the payoff of the habit you want to quit. Every pattern that sticks is doing something for you.
 38. (Mental clutter) The apology you're still waiting for: what would it change if it came? What would you do if it never does?
 39. (Self-honesty) Notice when you say "I'm just tired." Sometimes it's true. Sometimes it's the easiest word for something else.
