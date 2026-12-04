@@ -71,7 +71,7 @@ B17. Social rejection: what brain research says about how being left out registe
 ## Added 2026-11-20 (coaching / inner work)
 30. (Self-honesty) Which feeling do you skip straight past to get to anger? Name the one underneath.
 31. [used 2026-11-26] (Relationship patterns) Notice the role you slip into in a group: fixer, peacekeeper, joker. Who would you be if you put it down for one evening?
-32. (How change actually happens) Your old pattern will feel "right" for a while after you stop it. Familiar isn't the same as good.
+32. [used 2026-12-05] (How change actually happens) Your old pattern will feel "right" for a while after you stop it. Familiar isn't the same as good.
 33. [used 2026-11-25] (Mental clutter) The decision you keep re-making: write down why you made it, once, and stop reopening it.
 34. (Self-honesty) Ask yourself: who am I trying to impress with this? Then ask whether they're even watching.
 
@@ -81,3 +81,10 @@ B17. Social rejection: what brain research says about how being left out registe
 37. (How change actually happens) Name the payoff of the habit you want to quit. Every pattern that sticks is doing something for you.
 38. (Mental clutter) The apology you're still waiting for: what would it change if it came? What would you do if it never does?
 39. (Self-honesty) Notice when you say "I'm just tired." Sometimes it's true. Sometimes it's the easiest word for something else.
+
+## Added 2026-12-04 (coaching / inner work)
+40. (Relationship patterns) Notice who you apologize to the most. Is it because you're often wrong, or because their mood feels like your job?
+41. (Self-honesty) The question you avoid asking because you're afraid of the answer. Write it down. What would you do with either answer?
+42. (How change actually happens) Notice the first small sign that the old pattern is starting: a clenched jaw, a short reply, the urge to leave. Catching it early is half the work.
+43. (Mental clutter) The "should" list: write every "I should" running in your head. Cross out the ones that are really someone else's voice.
+44. (Relationship patterns) When someone gets close, what's the first flaw you go looking for in them? Ask what finding it would let you do.
