@@ -2413,5 +2413,51 @@
   ],
   "status": "scheduled",
   "metricoolUuid": "-5078229522634944645"
+ },
+ {
+  "date": "2026-12-05",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #32)",
+  "hook": "Familiar isn't the same as good.",
+  "status": "scheduled",
+  "piece": "2026-12-05-familiar",
+  "format": "carousel (IG + FB)",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "metricoolUuid": "-3210669507218683887"
+ },
+ {
+  "date": "2026-12-05",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #32)",
+  "hook": "Familiar isn't the same as good.",
+  "status": "scheduled",
+  "piece": "2026-12-05-familiar-video",
+  "format": "youtube short of slides",
+  "networks": [
+   "youtube"
+  ],
+  "metricoolUuid": "3013138426304021461"
+ },
+ {
+  "date": "2026-12-05",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #32)",
+  "hook": "Familiar isn't the same as good.",
+  "status": "scheduled",
+  "piece": "2026-12-05-familiar-01",
+  "format": "pinterest pin of cover",
+  "networks": [
+   "pinterest"
+  ],
+  "metricoolUuid": "-3729801557834055529"
  }
 ]
