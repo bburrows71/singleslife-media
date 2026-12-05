@@ -69,7 +69,7 @@ B17. Social rejection: what brain research says about how being left out registe
 29. [used 2026-11-20] (Relationship patterns) Notice who you go quiet around and who you get loud around. What's the difference?
 
 ## Added 2026-11-20 (coaching / inner work)
-30. (Self-honesty) Which feeling do you skip straight past to get to anger? Name the one underneath.
+30. [used 2026-12-06] (Self-honesty) Which feeling do you skip straight past to get to anger? Name the one underneath.
 31. [used 2026-11-26] (Relationship patterns) Notice the role you slip into in a group: fixer, peacekeeper, joker. Who would you be if you put it down for one evening?
 32. [used 2026-12-05] (How change actually happens) Your old pattern will feel "right" for a while after you stop it. Familiar isn't the same as good.
 33. [used 2026-11-25] (Mental clutter) The decision you keep re-making: write down why you made it, once, and stop reopening it.
