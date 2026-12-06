@@ -83,7 +83,7 @@ B17. Social rejection: what brain research says about how being left out registe
 39. (Self-honesty) Notice when you say "I'm just tired." Sometimes it's true. Sometimes it's the easiest word for something else.
 
 ## Added 2026-12-04 (coaching / inner work)
-40. (Relationship patterns) Notice who you apologize to the most. Is it because you're often wrong, or because their mood feels like your job?
+40. [used 2026-12-07] (Relationship patterns) Notice who you apologize to the most. Is it because you're often wrong, or because their mood feels like your job?
 41. (Self-honesty) The question you avoid asking because you're afraid of the answer. Write it down. What would you do with either answer?
 42. (How change actually happens) Notice the first small sign that the old pattern is starting: a clenched jaw, a short reply, the urge to leave. Catching it early is half the work.
 43. (Mental clutter) The "should" list: write every "I should" running in your head. Cross out the ones that are really someone else's voice.
