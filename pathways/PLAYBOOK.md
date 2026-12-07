@@ -154,3 +154,7 @@ Everything here overrides the Singles Life playbook for this brand.
   "Every complaint hides a request." (Nov 24) 38 views / 33 reached, "'Fine' isn't a feeling." (Nov 28) 33 / 31; carousels 5-13 views, 3-5 reached.
   Both brain posts were carousels and stayed small; put brain topics on Reel days when possible. Reels got 0 interactions: end with one direct question.
   Facebook 0 followers; YouTube 55 views reported (Nov 23-24 only), 0 subs. Report: reports/2026-11-30.md
+- 2026-12-07 (week Nov 30-Dec 6): Instagram 129 -> 129 followers (2 gained, 2 lost). Account views 102 / reach 62 (vs 145 / 103). Reels lead again:
+  "What came before the anger?" (Dec 6) 23 views / 21 reached, brain Reels "Hard on yourself. Does it help?" (Dec 2) 21 / 16 / 1 interaction and
+  "Here, or somewhere else?" (Nov 30) 15 / 11 / 1; carousels 2-13 views, 1-5 reached. Brain topics on Reel days worked better than as carousels.
+  YouTube first subscriber (0 -> 1), 163 views Nov 30-Dec 4. Facebook 0 followers. Report: reports/2026-12-07.md
