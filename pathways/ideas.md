@@ -73,7 +73,7 @@ B17. Social rejection: what brain research says about how being left out registe
 31. [used 2026-11-26] (Relationship patterns) Notice the role you slip into in a group: fixer, peacekeeper, joker. Who would you be if you put it down for one evening?
 32. [used 2026-12-05] (How change actually happens) Your old pattern will feel "right" for a while after you stop it. Familiar isn't the same as good.
 33. [used 2026-11-25] (Mental clutter) The decision you keep re-making: write down why you made it, once, and stop reopening it.
-34. (Self-honesty) Ask yourself: who am I trying to impress with this? Then ask whether they're even watching.
+34. [used 2026-12-09] (Self-honesty) Ask yourself: who am I trying to impress with this? Then ask whether they're even watching.
 
 ## Added 2026-11-25 (coaching / inner work)
 35. [used 2026-12-01] (Self-honesty) Notice what you say "I don't care" about. Is it true, or is it safer than admitting you do?
