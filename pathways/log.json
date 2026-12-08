@@ -2539,5 +2539,51 @@
   ],
   "status": "scheduled",
   "metricoolUuid": "-9083384050739492516"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "10:00",
+  "slot": "daily",
+  "area": "Self-honesty",
+  "source": "original (pathways/ideas.md #34)",
+  "hook": "Who is this for?",
+  "status": "scheduled",
+  "piece": "2026-12-09-who-to-impress",
+  "format": "carousel (IG + FB)",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "metricoolUuid": "6044587683753642910"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "10:00",
+  "slot": "daily",
+  "area": "Self-honesty",
+  "source": "original (pathways/ideas.md #34)",
+  "hook": "Who is this for?",
+  "status": "scheduled",
+  "piece": "2026-12-09-who-to-impress-video",
+  "format": "youtube short of slides",
+  "networks": [
+   "youtube"
+  ],
+  "metricoolUuid": "2944269030653119361"
+ },
+ {
+  "date": "2026-12-09",
+  "time": "10:00",
+  "slot": "daily",
+  "area": "Self-honesty",
+  "source": "original (pathways/ideas.md #34)",
+  "hook": "Who is this for?",
+  "status": "scheduled",
+  "piece": "2026-12-09-who-to-impress-01",
+  "format": "pinterest pin of cover",
+  "networks": [
+   "pinterest"
+  ],
+  "metricoolUuid": "4315659728268050601"
  }
 ]
