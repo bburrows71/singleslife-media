@@ -78,7 +78,7 @@ B17. [used 2026-12-10] Social rejection: what brain research says about how bein
 ## Added 2026-11-25 (coaching / inner work)
 35. [used 2026-12-01] (Self-honesty) Notice what you say "I don't care" about. Is it true, or is it safer than admitting you do?
 36. [used 2026-12-04] (Relationship patterns) Who do you only call when you need something, and who only calls you then? What does each side of that feel like?
-37. (How change actually happens) Name the payoff of the habit you want to quit. Every pattern that sticks is doing something for you.
+37. [used 2026-12-11] (How change actually happens) Name the payoff of the habit you want to quit. Every pattern that sticks is doing something for you.
 38. (Mental clutter) The apology you're still waiting for: what would it change if it came? What would you do if it never does?
 39. (Self-honesty) Notice when you say "I'm just tired." Sometimes it's true. Sometimes it's the easiest word for something else.
 
@@ -88,3 +88,10 @@ B17. [used 2026-12-10] Social rejection: what brain research says about how bein
 42. (How change actually happens) Notice the first small sign that the old pattern is starting: a clenched jaw, a short reply, the urge to leave. Catching it early is half the work.
 43. (Mental clutter) The "should" list: write every "I should" running in your head. Cross out the ones that are really someone else's voice.
 44. (Relationship patterns) When someone gets close, what's the first flaw you go looking for in them? Ask what finding it would let you do.
+
+## Added 2026-12-10 (coaching / inner work)
+45. (Self-honesty) Notice what you're quick to judge in other people. Ask whether it's something you were never allowed to be.
+46. (Relationship patterns) Think of the last time you said "it's fine" and it wasn't. What did you want to say instead, and what stopped you?
+47. (How change actually happens) Expect the old pattern to show up when you're tired, hungry or stressed. Plan for that moment, not your best day.
+48. (Mental clutter) The worry you carry for someone else that isn't yours to carry. What part is actually yours to do?
+49. (Relationship patterns) Notice whose approval you still check for before you decide something. What would you choose if they'd never know?
