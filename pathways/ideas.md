@@ -91,7 +91,7 @@ B17. [used 2026-12-10] Social rejection: what brain research says about how bein
 
 ## Added 2026-12-10 (coaching / inner work)
 45. (Self-honesty) Notice what you're quick to judge in other people. Ask whether it's something you were never allowed to be.
-46. (Relationship patterns) Think of the last time you said "it's fine" and it wasn't. What did you want to say instead, and what stopped you?
+46. (Relationship patterns) Think of the last time you agreed just to end an argument. What did you actually think, and what did agreeing save you from?
 47. (How change actually happens) Expect the old pattern to show up when you're tired, hungry or stressed. Plan for that moment, not your best day.
 48. (Mental clutter) The worry you carry for someone else that isn't yours to carry. What part is actually yours to do?
 49. (Relationship patterns) Notice whose approval you still check for before you decide something. What would you choose if they'd never know?
