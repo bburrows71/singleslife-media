@@ -28,6 +28,12 @@ B14. [used 2026-12-08] Gratitude and the brain: what studies have (and haven't) 
 B15. [used 2026-12-02] Self-compassion vs self-criticism: what research says about how people respond to their own mistakes.
 B16. Expressive writing: what studies found about writing down difficult experiences.
 B17. [used 2026-12-10] Social rejection: what brain research says about how being left out registers.
+(Added 2026-12-13: brain topics were nearly used up. B16 held: it sits close to the 2026-12-08 gratitude-letter study and 2026-12-13 "write it down"; free from 2026-12-20.)
+B18. [used 2026-12-14] Curiosity and memory: what research found about curiosity, learning and the brain's reward circuit.
+B19. Uncertainty and stress: what research says about not knowing vs. knowing an outcome.
+B20. Interoception: what research says about noticing signals from inside the body.
+B21. Awe: what studies have (and haven't) shown about awe and how people see themselves.
+B22. Kindness / helping others: what research says about giving and mood.
 
 ## Self-honesty
 1. [used 2026-10-20] Three questions for the end of a hard day: What did I feel today that I didn't say? Where did I run on autopilot? What's one thing I'd do differently tomorrow?
