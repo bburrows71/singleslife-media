@@ -2711,5 +2711,22 @@
    "pinterest"
   ],
   "metricoolUuid": "-1703804847147433425"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "18:00",
+  "slot": "daily",
+  "piece": "2026-12-14-curious-or-critical-video",
+  "area": "Brain & behavior",
+  "format": "reel (IG feed + FB reel + YT short)",
+  "source": "https://www.sciencedaily.com/releases/2014/10/141002123631.htm (Gruber, Gelman & Ranganath, Neuron 2014; pathways/ideas.md B18)",
+  "hook": "Curious, or critical?",
+  "networks": [
+   "instagram",
+   "facebook",
+   "youtube"
+  ],
+  "status": "scheduled",
+  "metricoolUuid": "6531459998665100992"
  }
 ]
