@@ -2728,5 +2728,51 @@
   ],
   "status": "scheduled",
   "metricoolUuid": "6531459998665100992"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "10:00",
+  "slot": "daily",
+  "area": "Relationship patterns",
+  "source": "original (pathways/ideas.md #44)",
+  "hook": "The flaw you go looking for.",
+  "status": "scheduled",
+  "piece": "carousel",
+  "format": "carousel (IG + FB)",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "metricoolUuid": "-1831871097079840522"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "10:00",
+  "slot": "daily",
+  "area": "Relationship patterns",
+  "source": "original (pathways/ideas.md #44)",
+  "hook": "The flaw you go looking for.",
+  "status": "scheduled",
+  "piece": "youtube-short",
+  "format": "youtube short of slides",
+  "networks": [
+   "youtube"
+  ],
+  "metricoolUuid": "8867955654279383004"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "10:00",
+  "slot": "daily",
+  "area": "Relationship patterns",
+  "source": "original (pathways/ideas.md #44)",
+  "hook": "The flaw you go looking for.",
+  "status": "scheduled",
+  "piece": "pin",
+  "format": "pinterest pin of cover",
+  "networks": [
+   "pinterest"
+  ],
+  "metricoolUuid": "-5498520198926480526"
  }
 ]
