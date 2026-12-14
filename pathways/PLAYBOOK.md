@@ -158,3 +158,7 @@ Everything here overrides the Singles Life playbook for this brand.
   "What came before the anger?" (Dec 6) 23 views / 21 reached, brain Reels "Hard on yourself. Does it help?" (Dec 2) 21 / 16 / 1 interaction and
   "Here, or somewhere else?" (Nov 30) 15 / 11 / 1; carousels 2-13 views, 1-5 reached. Brain topics on Reel days worked better than as carousels.
   YouTube first subscriber (0 -> 1), 163 views Nov 30-Dec 4. Facebook 0 followers. Report: reports/2026-12-07.md
+- 2026-12-14 (week Dec 7-13): Instagram 129 -> 130 followers (2 gained, 2 lost). Account views 100 / reach 28 (vs 102 / 62): reach fell sharply.
+  Quietest Reels yet: brain Reel "Left out hurts. That's real." (Dec 10) 9 views / 8 reached led; "Still waiting for that apology?" (Dec 12) 7 / 5;
+  carousels 6-7 views with 1 interaction each, Reels 0 interactions. Last week's "What came before the anger?" kept growing (29 views / 26 reached).
+  YouTube 1 subscriber, 134 views Dec 7-11. Facebook 0 followers, 52 media views. Report: reports/2026-12-14.md
