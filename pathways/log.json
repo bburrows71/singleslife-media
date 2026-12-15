@@ -2774,5 +2774,22 @@
    "pinterest"
   ],
   "metricoolUuid": "-5498520198926480526"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "18:00",
+  "slot": "daily",
+  "piece": "reel",
+  "area": "Brain & behavior",
+  "format": "reel (IG feed + FB reel + YT short)",
+  "source": "https://magazine.hms.harvard.edu/articles/making-sense-interoception (Harvard Medicine Magazine, 2024; ideas.md B20)",
+  "hook": "Check in below the neck.",
+  "networks": [
+   "instagram",
+   "facebook",
+   "youtube"
+  ],
+  "status": "scheduled",
+  "metricoolUuid": "1292524865638909546"
  }
 ]
