@@ -2791,5 +2791,51 @@
   ],
   "status": "scheduled",
   "metricoolUuid": "1292524865638909546"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "11:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #17)",
+  "hook": "What worked this week?",
+  "status": "scheduled",
+  "piece": "carousel",
+  "format": "carousel (IG + FB)",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "metricoolUuid": "-7886006499690067437"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "11:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #17)",
+  "hook": "What worked this week?",
+  "status": "scheduled",
+  "piece": "youtube short",
+  "format": "youtube short of slides",
+  "networks": [
+   "youtube"
+  ],
+  "metricoolUuid": "-9183193559652020737"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "11:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #17)",
+  "hook": "What worked this week?",
+  "status": "scheduled",
+  "piece": "pin",
+  "format": "pinterest pin of cover",
+  "networks": [
+   "pinterest"
+  ],
+  "metricoolUuid": "-1954305670143980356"
  }
 ]

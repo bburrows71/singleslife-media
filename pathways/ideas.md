@@ -56,7 +56,7 @@ B22. Kindness / helping others: what research says about giving and mood.
 14. [used 2026-10-24] Start smaller than feels useful.
 15. [used 2026-10-30] A bad day isn't starting over.
 16. [used 2026-11-06] Pick one thing to stop this month instead of five to start.
-17. (close to #18, used 2026-11-11: hold until 2026-12-11) A 10-minute weekly look back: what worked, what didn't, one change.
+17. [used 2026-12-17] A 10-minute weekly look back: what worked, what didn't, one change.
 18. [used 2026-11-11] Compare yourself to last month's you, not to someone else's highlight reel.
 19. [used 2026-11-18] "No" is a complete sentence. You don't owe a long explanation.
 
