@@ -2837,5 +2837,22 @@
    "pinterest"
   ],
   "metricoolUuid": "-1954305670143980356"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "18:00",
+  "slot": "daily",
+  "piece": "reel",
+  "area": "Mental clutter",
+  "format": "reel (IG feed + FB reel + YT short)",
+  "source": "original (pathways/ideas.md #48)",
+  "hook": "Is that worry yours to carry?",
+  "networks": [
+   "instagram",
+   "facebook",
+   "youtube"
+  ],
+  "status": "scheduled",
+  "metricoolUuid": "-8336759640477054000"
  }
 ]
