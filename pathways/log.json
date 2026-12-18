@@ -2854,5 +2854,51 @@
   ],
   "status": "scheduled",
   "metricoolUuid": "-8336759640477054000"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "Self-honesty",
+  "source": "original (pathways/ideas.md #45)",
+  "hook": "What are you quick to judge?",
+  "status": "scheduled",
+  "piece": "carousel",
+  "format": "carousel (IG + FB)",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "metricoolUuid": "499112857499615551"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "Self-honesty",
+  "source": "original (pathways/ideas.md #45)",
+  "hook": "What are you quick to judge?",
+  "status": "scheduled",
+  "piece": "youtube short",
+  "format": "youtube short of slides",
+  "networks": [
+   "youtube"
+  ],
+  "metricoolUuid": "5371135799797305047"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "Self-honesty",
+  "source": "original (pathways/ideas.md #45)",
+  "hook": "What are you quick to judge?",
+  "status": "scheduled",
+  "piece": "pin",
+  "format": "pinterest pin of cover",
+  "networks": [
+   "pinterest"
+  ],
+  "metricoolUuid": "-917894260737620596"
  }
 ]
