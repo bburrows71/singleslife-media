@@ -91,7 +91,7 @@ B22. Kindness / helping others: what research says about giving and mood.
 ## Added 2026-12-04 (coaching / inner work)
 40. [used 2026-12-07] (Relationship patterns) Notice who you apologize to the most. Is it because you're often wrong, or because their mood feels like your job?
 41. [used 2026-12-13] (Self-honesty) The question you avoid asking because you're afraid of the answer. Write it down. What would you do with either answer?
-42. (How change actually happens) Notice the first small sign that the old pattern is starting: a clenched jaw, a short reply, the urge to leave. Catching it early is half the work.
+42. [used 2026-12-21] (How change actually happens) Notice the first small sign that the old pattern is starting: a clenched jaw, a short reply, the urge to leave. Catching it early is half the work.
 43. (Mental clutter) The "should" list: write every "I should" running in your head. Cross out the ones that are really someone else's voice.
 44. [used 2026-12-15] (Relationship patterns) When someone gets close, what's the first flaw you go looking for in them? Ask what finding it would let you do.
 
@@ -101,3 +101,10 @@ B22. Kindness / helping others: what research says about giving and mood.
 47. (How change actually happens) Expect the old pattern to show up when you're tired, hungry or stressed. Plan for that moment, not your best day.
 48. [used 2026-12-18] (Mental clutter) The worry you carry for someone else that isn't yours to carry. What part is actually yours to do?
 49. (Relationship patterns) Notice whose approval you still check for before you decide something. What would you choose if they'd never know?
+
+## Added 2026-12-20 (coaching / inner work)
+50. (Self-honesty) Notice what you do right after you say "it doesn't matter." If it didn't matter, would you still be thinking about it?
+51. (Relationship patterns) Who do you explain yourself to over and over? Ask what you're hoping they'll finally say.
+52. (How change actually happens) Name what you're giving up by changing, not just what you're gaining. Every change costs something, and it helps to say what.
+53. (Mental clutter) The thing you keep meaning to say to someone and never do. Is it waiting for the right moment, or for a moment that won't come?
+54. (Self-honesty) Notice when you ask for advice you've already decided not to take. What were you really asking for?
