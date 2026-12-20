@@ -2917,5 +2917,51 @@
   ],
   "status": "scheduled",
   "metricoolUuid": "1139383865488786388"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #42)",
+  "hook": "Catch it at the first sign.",
+  "status": "scheduled",
+  "piece": "carousel",
+  "format": "carousel (IG + FB)",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "metricoolUuid": "8844855195921632662"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #42)",
+  "hook": "Catch it at the first sign.",
+  "status": "scheduled",
+  "piece": "youtube short",
+  "format": "youtube short of slides",
+  "networks": [
+   "youtube"
+  ],
+  "metricoolUuid": "2366287350054407769"
+ },
+ {
+  "date": "2026-12-21",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #42)",
+  "hook": "Catch it at the first sign.",
+  "status": "scheduled",
+  "piece": "pin",
+  "format": "pinterest pin of cover",
+  "networks": [
+   "pinterest"
+  ],
+  "metricoolUuid": "-67238435119346629"
  }
 ]
