@@ -162,3 +162,6 @@ Everything here overrides the Singles Life playbook for this brand.
   Quietest Reels yet: brain Reel "Left out hurts. That's real." (Dec 10) 9 views / 8 reached led; "Still waiting for that apology?" (Dec 12) 7 / 5;
   carousels 6-7 views with 1 interaction each, Reels 0 interactions. Last week's "What came before the anger?" kept growing (29 views / 26 reached).
   YouTube 1 subscriber, 134 views Dec 7-11. Facebook 0 followers, 52 media views. Report: reports/2026-12-14.md
+- 2026-12-21 (week Dec 14-20): Instagram 130 -> 128 followers (2 gained, 3 lost). Account views 71 / reach 27 (vs 100 / 28). Best: carousel "The flaw you go looking for."
+  (Dec 15) 13 views / 3 reached / 1 interaction; Reel "Agreed just to end it?" (Dec 20) 8 / 8 after a day. Two Reels (Dec 16 brain, Dec 18) show 0 views in Metricool.
+  Relationship-pattern hooks led both formats; carousels got all 4 interactions, Reels 0 again. YouTube 1 subscriber, 97 views Dec 14-18. Facebook 0 followers. Report: reports/2026-12-21.md
