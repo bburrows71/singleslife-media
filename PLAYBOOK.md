@@ -140,3 +140,5 @@ The owner can still edit or delete anything in the Metricool planner before it g
 - 2026-12-14 (week Dec 7-13): ninth straight week with nothing published (sources blocked on the Dec 11 run). IG followers 52 -> 50 (5 views, 2 reached);
   TikTok flat at 9 (1 view on old videos); FB flat at 4 (3 page views, 2 media views); YT flat at 50 (0 views). No new learnings.
   Report: reports/2026-12-14.md
+- 2026-12-21 (week Dec 14-20): tenth week with nothing published (sources still blocked). TikTok 6 views from old videos, FB 3 media
+  views and +1 follower (4 -> 5), IG 0 reach (50 flat), YT 0 (50 flat). No new learnings. Report: reports/2026-12-21.md
