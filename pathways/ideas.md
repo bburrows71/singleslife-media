@@ -92,7 +92,7 @@ B22. Kindness / helping others: what research says about giving and mood.
 40. [used 2026-12-07] (Relationship patterns) Notice who you apologize to the most. Is it because you're often wrong, or because their mood feels like your job?
 41. [used 2026-12-13] (Self-honesty) The question you avoid asking because you're afraid of the answer. Write it down. What would you do with either answer?
 42. [used 2026-12-21] (How change actually happens) Notice the first small sign that the old pattern is starting: a clenched jaw, a short reply, the urge to leave. Catching it early is half the work.
-43. (Mental clutter) The "should" list: write every "I should" running in your head. Cross out the ones that are really someone else's voice.
+43. [used 2026-12-23] (Mental clutter) The "should" list: write every "I should" running in your head. Cross out the ones that are really someone else's voice.
 44. [used 2026-12-15] (Relationship patterns) When someone gets close, what's the first flaw you go looking for in them? Ask what finding it would let you do.
 
 ## Added 2026-12-10 (coaching / inner work)
