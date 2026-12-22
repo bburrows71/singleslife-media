@@ -2980,5 +2980,51 @@
   ],
   "status": "scheduled",
   "metricoolUuid": "3698555423156555381"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "10:00",
+  "slot": "daily",
+  "area": "Mental clutter",
+  "source": "original (pathways/ideas.md #43)",
+  "hook": "Whose \"should\" is that?",
+  "status": "scheduled",
+  "piece": "carousel",
+  "format": "carousel (IG + FB)",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "metricoolUuid": "3455937243838499033"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "10:00",
+  "slot": "daily",
+  "area": "Mental clutter",
+  "source": "original (pathways/ideas.md #43)",
+  "hook": "Whose \"should\" is that?",
+  "status": "scheduled",
+  "piece": "youtube short",
+  "format": "youtube short of slides",
+  "networks": [
+   "youtube"
+  ],
+  "metricoolUuid": "-387787014834993517"
+ },
+ {
+  "date": "2026-12-23",
+  "time": "10:00",
+  "slot": "daily",
+  "area": "Mental clutter",
+  "source": "original (pathways/ideas.md #43)",
+  "hook": "Whose \"should\" is that?",
+  "status": "scheduled",
+  "piece": "pin",
+  "format": "pinterest pin of cover",
+  "networks": [
+   "pinterest"
+  ],
+  "metricoolUuid": "-6573354092773224605"
  }
 ]
