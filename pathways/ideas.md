@@ -33,7 +33,7 @@ B18. [used 2026-12-14] Curiosity and memory: what research found about curiosity
 B19. [used 2026-12-22] Uncertainty and stress: what research says about not knowing vs. knowing an outcome.
 B20. [used 2026-12-16] Interoception: what research says about noticing signals from inside the body.
 B21. Awe: what studies have (and haven't) shown about awe and how people see themselves.
-B22. Kindness / helping others: what research says about giving and mood.
+B22. [used 2026-12-24] Kindness / helping others: what research says about giving and mood.
 
 ## Self-honesty
 1. [used 2026-10-20] Three questions for the end of a hard day: What did I feel today that I didn't say? Where did I run on autopilot? What's one thing I'd do differently tomorrow?
