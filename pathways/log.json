@@ -3026,5 +3026,22 @@
    "pinterest"
   ],
   "metricoolUuid": "-6573354092773224605"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "18:00",
+  "slot": "daily",
+  "piece": "reel",
+  "area": "Brain & behavior",
+  "format": "reel (IG feed + FB reel + YT short)",
+  "source": "https://ox.ac.uk/node/512686 (University of Oxford news: Curry et al., 'Happy to Help?' review of kindness studies; pathways/ideas.md B22)",
+  "hook": "Kindness helps. A little.",
+  "networks": [
+   "instagram",
+   "facebook",
+   "youtube"
+  ],
+  "status": "scheduled",
+  "metricoolUuid": "-14534612223505448"
  }
 ]
