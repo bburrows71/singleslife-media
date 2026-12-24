@@ -3043,5 +3043,51 @@
   ],
   "status": "scheduled",
   "metricoolUuid": "-14534612223505448"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #47)",
+  "hook": "Plan for your worst moment.",
+  "status": "scheduled",
+  "piece": "carousel",
+  "format": "carousel (IG + FB)",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "metricoolUuid": "-2070360602250293627"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #47)",
+  "hook": "Plan for your worst moment.",
+  "status": "scheduled",
+  "piece": "youtube short",
+  "format": "youtube short of slides",
+  "networks": [
+   "youtube"
+  ],
+  "metricoolUuid": "7095301373297053650"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "How change actually happens",
+  "source": "original (pathways/ideas.md #47)",
+  "hook": "Plan for your worst moment.",
+  "status": "scheduled",
+  "piece": "pin",
+  "format": "pinterest pin of cover",
+  "networks": [
+   "pinterest"
+  ],
+  "metricoolUuid": "-32853433099465128"
  }
 ]
