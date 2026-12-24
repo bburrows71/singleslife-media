@@ -98,7 +98,7 @@ B22. [used 2026-12-24] Kindness / helping others: what research says about givin
 ## Added 2026-12-10 (coaching / inner work)
 45. [used 2026-12-19] (Self-honesty) Notice what you're quick to judge in other people. Ask whether it's something you were never allowed to be.
 46. [used 2026-12-20] (Relationship patterns) Think of the last time you agreed just to end an argument. What did you actually think, and what did agreeing save you from?
-47. (How change actually happens) Expect the old pattern to show up when you're tired, hungry or stressed. Plan for that moment, not your best day.
+47. [used 2026-12-25] (How change actually happens) Expect the old pattern to show up when you're tired, hungry or stressed. Plan for that moment, not your best day.
 48. [used 2026-12-18] (Mental clutter) The worry you carry for someone else that isn't yours to carry. What part is actually yours to do?
 49. (Relationship patterns) Notice whose approval you still check for before you decide something. What would you choose if they'd never know?
 
