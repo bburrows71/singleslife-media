@@ -104,7 +104,14 @@ B22. [used 2026-12-24] Kindness / helping others: what research says about givin
 
 ## Added 2026-12-20 (coaching / inner work)
 50. (Self-honesty) Notice what you do right after you say "it doesn't matter." If it didn't matter, would you still be thinking about it?
-51. (Relationship patterns) Who do you explain yourself to over and over? Ask what you're hoping they'll finally say.
+51. [used 2026-12-26] (Relationship patterns) Who do you explain yourself to over and over? Ask what you're hoping they'll finally say.
 52. (How change actually happens) Name what you're giving up by changing, not just what you're gaining. Every change costs something, and it helps to say what.
 53. (Mental clutter) The thing you keep meaning to say to someone and never do. Is it waiting for the right moment, or for a moment that won't come?
 54. (Self-honesty) Notice when you ask for advice you've already decided not to take. What were you really asking for?
+
+## Added 2026-12-25 (coaching / inner work)
+55. (Relationship patterns) Notice what you do when someone you love is quiet for too long. Do you ask, wait, or start guessing what you did wrong?
+56. (How change actually happens) The year-end itch to change everything at once: pick the one pattern that costs you the most and start there.
+57. (Mental clutter) The old argument you still win in your head. What would it take to let it end without a winner?
+58. (Self-honesty) Notice what you call "being honest" with others. Is it honesty, or a way to say something hurtful without owning it?
+59. (Relationship patterns) Notice how you leave a disagreement: walk out, go silent, or keep going until they give up. What does each one protect you from?
