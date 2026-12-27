@@ -3152,5 +3152,22 @@
   ],
   "status": "scheduled",
   "metricoolUuid": "2276955224335337916"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "18:00",
+  "slot": "daily",
+  "piece": "2026-12-28-awe",
+  "area": "Brain & behavior",
+  "format": "reel (IG feed + FB reel + YT short)",
+  "source": "https://greatergood.berkeley.edu/article/item/how_awe_brings_people_together (Greater Good Science Center, UC Berkeley, on Bai et al.'s awe / small-self studies; pathways/ideas.md B21)",
+  "hook": "Feeling small, in a good way.",
+  "networks": [
+   "instagram",
+   "facebook",
+   "youtube"
+  ],
+  "status": "scheduled",
+  "metricoolUuid": "-8657581984360804445"
  }
 ]
