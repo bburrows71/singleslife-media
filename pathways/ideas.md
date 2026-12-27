@@ -32,7 +32,7 @@ B17. [used 2026-12-10] Social rejection: what brain research says about how bein
 B18. [used 2026-12-14] Curiosity and memory: what research found about curiosity, learning and the brain's reward circuit.
 B19. [used 2026-12-22] Uncertainty and stress: what research says about not knowing vs. knowing an outcome.
 B20. [used 2026-12-16] Interoception: what research says about noticing signals from inside the body.
-B21. Awe: what studies have (and haven't) shown about awe and how people see themselves.
+B21. [used 2026-12-28] Awe: what studies have (and haven't) shown about awe and how people see themselves.
 B22. [used 2026-12-24] Kindness / helping others: what research says about giving and mood.
 
 ## Self-honesty
