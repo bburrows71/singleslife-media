@@ -165,3 +165,6 @@ Everything here overrides the Singles Life playbook for this brand.
 - 2026-12-21 (week Dec 14-20): Instagram 130 -> 128 followers (2 gained, 3 lost). Account views 71 / reach 27 (vs 100 / 28). Best: carousel "The flaw you go looking for."
   (Dec 15) 13 views / 3 reached / 1 interaction; Reel "Agreed just to end it?" (Dec 20) 8 / 8 after a day. Two Reels (Dec 16 brain, Dec 18) show 0 views in Metricool.
   Relationship-pattern hooks led both formats; carousels got all 4 interactions, Reels 0 again. YouTube 1 subscriber, 97 views Dec 14-18. Facebook 0 followers. Report: reports/2026-12-21.md
+- 2026-12-28 (week Dec 21-27): Instagram 129 -> 129 followers (1 gained, 1 lost). Account views 40 / reach 17 (vs 71 / 27), holiday week. Best: Reel "Explaining yourself. Again."
+  (Dec 26) 9 views / 7 reached; carousel "Asking, or already decided?" (Dec 27) 9 / 2 / 1 interaction. Both brain Reels weakest (0-2 views). Carousels got 5 of 6 interactions; Reels 0 again.
+  YouTube 1 subscriber, 116 views Dec 21-25. Facebook 0 followers. Report: reports/2026-12-28.md
