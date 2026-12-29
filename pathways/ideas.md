@@ -111,7 +111,7 @@ B22. [used 2026-12-24] Kindness / helping others: what research says about givin
 
 ## Added 2026-12-25 (coaching / inner work)
 55. [used 2026-12-29] (Relationship patterns) Notice what you do when someone you love is quiet for too long. Do you ask, wait, or start guessing what you did wrong?
-56. (How change actually happens) The year-end itch to change everything at once: pick the one pattern that costs you the most and start there.
+56. [used 2026-12-30] (How change actually happens) The year-end itch to change everything at once: pick the one pattern that costs you the most and start there.
 57. (Mental clutter) The old argument you still win in your head. What would it take to let it end without a winner?
 58. (Self-honesty) Notice what you call "being honest" with others. Is it honesty, or a way to say something hurtful without owning it?
 59. (Relationship patterns) Notice how you leave a disagreement: walk out, go silent, or keep going until they give up. What does each one protect you from?
