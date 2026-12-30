@@ -3232,5 +3232,51 @@
   ],
   "status": "scheduled",
   "metricoolUuid": "-2288913414170983809"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "Self-honesty",
+  "source": "original (pathways/ideas.md #39)",
+  "hook": "\"I'm just tired.\" Is it?",
+  "status": "scheduled",
+  "piece": "2026-12-31-tired",
+  "format": "carousel (IG + FB)",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "metricoolUuid": "-1560940507380101648"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "Self-honesty",
+  "source": "original (pathways/ideas.md #39)",
+  "hook": "\"I'm just tired.\" Is it?",
+  "status": "scheduled",
+  "piece": "youtube short",
+  "format": "youtube short of slides",
+  "networks": [
+   "youtube"
+  ],
+  "metricoolUuid": "2071428656520056419"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "09:00",
+  "slot": "daily",
+  "area": "Self-honesty",
+  "source": "original (pathways/ideas.md #39)",
+  "hook": "\"I'm just tired.\" Is it?",
+  "status": "scheduled",
+  "piece": "pin",
+  "format": "pinterest pin of cover",
+  "networks": [
+   "pinterest"
+  ],
+  "metricoolUuid": "6198773976559012353"
  }
 ]
