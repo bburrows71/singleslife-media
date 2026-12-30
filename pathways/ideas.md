@@ -86,7 +86,7 @@ B22. [used 2026-12-24] Kindness / helping others: what research says about givin
 36. [used 2026-12-04] (Relationship patterns) Who do you only call when you need something, and who only calls you then? What does each side of that feel like?
 37. [used 2026-12-11] (How change actually happens) Name the payoff of the habit you want to quit. Every pattern that sticks is doing something for you.
 38. [used 2026-12-12] (Mental clutter) The apology you're still waiting for: what would it change if it came? What would you do if it never does?
-39. (overlaps the 2026-11-27 willpower post's "am I actually tired": hold until 2026-12-27) (Self-honesty) Notice when you say "I'm just tired." Sometimes it's true. Sometimes it's the easiest word for something else.
+39. [used 2026-12-31] (Self-honesty) Notice when you say "I'm just tired." Sometimes it's true. Sometimes it's the easiest word for something else.
 
 ## Added 2026-12-04 (coaching / inner work)
 40. [used 2026-12-07] (Relationship patterns) Notice who you apologize to the most. Is it because you're often wrong, or because their mood feels like your job?
@@ -115,3 +115,10 @@ B22. [used 2026-12-24] Kindness / helping others: what research says about givin
 57. (Mental clutter) The old argument you still win in your head. What would it take to let it end without a winner?
 58. (Self-honesty) Notice what you call "being honest" with others. Is it honesty, or a way to say something hurtful without owning it?
 59. (Relationship patterns) Notice how you leave a disagreement: walk out, go silent, or keep going until they give up. What does each one protect you from?
+
+## Added 2026-12-30 (coaching / inner work)
+60. (How change actually happens) Notice who benefits from you staying the same. Change can unsettle people close to you, and that's worth expecting.
+61. (Mental clutter) The mistake you keep replaying from years ago. Ask what you learned from it, and whether replaying it is still teaching you anything.
+62. (Relationship patterns) Notice what you hold back early on with someone new. Is it privacy, or a test to see if they'll stay once they find out?
+63. (Self-honesty) Notice the thing you're "too busy" for. Is it time you lack, or a reason not to start?
+64. (Relationship patterns) Notice who you only show your good days to. What do you think would happen if they saw a bad one?
