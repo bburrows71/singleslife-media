@@ -118,7 +118,7 @@ B22. [used 2026-12-24] Kindness / helping others: what research says about givin
 
 ## Added 2026-12-30 (coaching / inner work)
 60. (How change actually happens) Notice who benefits from you staying the same. Change can unsettle people close to you, and that's worth expecting.
-61. (Mental clutter) The mistake you keep replaying from years ago. Ask what you learned from it, and whether replaying it is still teaching you anything.
+61. [used 2027-01-01] (Mental clutter) The mistake you keep replaying from years ago. Ask what you learned from it, and whether replaying it is still teaching you anything.
 62. (Relationship patterns) Notice what you hold back early on with someone new. Is it privacy, or a test to see if they'll stay once they find out?
 63. (Self-honesty) Notice the thing you're "too busy" for. Is it time you lack, or a reason not to start?
 64. (Relationship patterns) Notice who you only show your good days to. What do you think would happen if they saw a bad one?
