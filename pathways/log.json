@@ -3278,5 +3278,51 @@
    "pinterest"
   ],
   "metricoolUuid": "6198773976559012353"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "11:00",
+  "slot": "daily",
+  "area": "Mental clutter",
+  "source": "original (pathways/ideas.md #61)",
+  "hook": "That old mistake. Again?",
+  "status": "scheduled",
+  "piece": "2027-01-01-replay",
+  "format": "carousel (IG + FB)",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "metricoolUuid": "-1485749103090382253"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "11:00",
+  "slot": "daily",
+  "area": "Mental clutter",
+  "source": "original (pathways/ideas.md #61)",
+  "hook": "That old mistake. Again?",
+  "status": "scheduled",
+  "piece": "youtube short",
+  "format": "youtube short of slides",
+  "networks": [
+   "youtube"
+  ],
+  "metricoolUuid": "-7683732833846735116"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "11:00",
+  "slot": "daily",
+  "area": "Mental clutter",
+  "source": "original (pathways/ideas.md #61)",
+  "hook": "That old mistake. Again?",
+  "status": "scheduled",
+  "piece": "pin",
+  "format": "pinterest pin of cover",
+  "networks": [
+   "pinterest"
+  ],
+  "metricoolUuid": "-1943813443481878400"
  }
 ]
