@@ -121,4 +121,4 @@ B22. [used 2026-12-24] Kindness / helping others: what research says about givin
 61. [used 2027-01-01] (Mental clutter) The mistake you keep replaying from years ago. Ask what you learned from it, and whether replaying it is still teaching you anything.
 62. (Relationship patterns) Notice what you hold back early on with someone new. Is it privacy, or a test to see if they'll stay once they find out?
 63. (Self-honesty) Notice the thing you're "too busy" for. Is it time you lack, or a reason not to start?
-64. (Relationship patterns) Notice who you only show your good days to. What do you think would happen if they saw a bad one?
+64. [used 2027-01-02] (Relationship patterns) Notice who you only show your good days to. What do you think would happen if they saw a bad one?
