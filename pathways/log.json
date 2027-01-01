@@ -3324,5 +3324,22 @@
    "pinterest"
   ],
   "metricoolUuid": "-1943813443481878400"
+ },
+ {
+  "date": "2027-01-02",
+  "time": "18:00",
+  "slot": "daily",
+  "piece": "2027-01-02-bad-days",
+  "area": "Relationship patterns",
+  "format": "reel (IG feed + FB reel + YT short)",
+  "source": "original (pathways/ideas.md #64)",
+  "hook": "Who sees your bad days?",
+  "networks": [
+   "instagram",
+   "facebook",
+   "youtube"
+  ],
+  "status": "scheduled",
+  "metricoolUuid": "3860250337218415657"
  }
 ]
